@@ -1,0 +1,1 @@
+const EXERCISES=["Bench Press", "Incline Bench Press", "Push Up", "Squat", "Front Squat", "Leg Press", "Deadlift", "Romanian Deadlift", "Pull Up", "Lat Pulldown", "Barbell Row", "Dumbbell Row", "Shoulder Press", "Lateral Raise", "Bicep Curl", "Hammer Curl", "Tricep Pushdown", "Dips", "Calf Raise", "Plank"]

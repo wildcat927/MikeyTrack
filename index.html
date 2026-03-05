@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workout Tracker</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+<div class="title">💪 Workout Tracker</div>
+<button id="themeToggle">🌓</button>
+</header>
+
+<section id="logView" class="view active">
+
+<div class="card big">
+<h2>Log Set</h2>
+
+<label>Exercise</label>
+<select id="exercise"></select>
+
+<div class="row">
+<input id="weight" type="number" placeholder="Weight">
+<input id="reps" type="number" placeholder="Reps">
+</div>
+
+<button id="logBtn" class="primary">Log Set</button>
+
+</div>
+
+<div class="card">
+<h3>Recent Sets</h3>
+<ul id="recent"></ul>
+</div>
+
+</section>
+
+
+<section id="progressView" class="view">
+
+<div class="card">
+<h2>Weekly Volume</h2>
+<canvas id="volumeChart"></canvas>
+</div>
+
+</section>
+
+
+<section id="libraryView" class="view">
+
+<div class="card">
+<h2>Exercise Library</h2>
+<ul id="library"></ul>
+</div>
+
+</section>
+
+
+<section id="settingsView" class="view">
+
+<div class="card">
+<h2>Data</h2>
+
+<button id="exportBtn">Export Data</button>
+<input type="file" id="importFile">
+
+<button id="resetBtn" class="danger">Reset All Data</button>
+
+</div>
+
+</section>
+
+
+<nav class="nav">
+
+<button data-view="logView">🏋️</button>
+<button data-view="progressView">📈</button>
+<button data-view="libraryView">📚</button>
+<button data-view="settingsView">⚙️</button>
+
+</nav>
+
+
+<script src="db.js"></script>
+<script src="exercises.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
